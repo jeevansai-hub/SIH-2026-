@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     "SIH26001",
     "government problem statements",
   ],
-  authors: [{ name: "Vedant Chalke" }],
+  authors: [{ name: "M.Jeevan sai" }],
   openGraph: {
     type: "website",
     siteName: "SIH 2026 Problem Statements",
