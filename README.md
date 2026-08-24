@@ -1,7 +1,7 @@
 # SIH 2026 Problem Statements
 
-[![Data refresh](https://github.com/vedantchalke36/sih-2026-problem-statements/actions/workflows/refresh-data.yml/badge.svg)](https://github.com/vedantchalke36/sih-2026-problem-statements/actions/workflows/refresh-data.yml)
-[![CI](https://github.com/vedantchalke36/sih-2026-problem-statements/actions/workflows/ci.yml/badge.svg)](https://github.com/vedantchalke36/sih-2026-problem-statements/actions/workflows/ci.yml)
+[![Data refresh](https://github.com/jeevansai-hub/SIH-2026-/actions/workflows/refresh-data.yml/badge.svg)](https://github.com/jeevansai-hub/SIH-2026-/actions/workflows/refresh-data.yml)
+[![CI](https://github.com/jeevansai-hub/SIH-2026-/actions/workflows/ci.yml/badge.svg)](https://github.com/jeevansai-hub/SIH-2026-/actions/workflows/ci.yml)
 
 All **226 problem statements** from [Smart India Hackathon 2026](https://www.sih.gov.in/sih2026PS) in one searchable place - clean markdown, JSON and CSV, plus a fast bilingual web app to browse, filter and shortlist them.
 
